@@ -78,6 +78,8 @@ Modern EMFI setups typically include:
 - Triggering and synchronization electronics
 - Analysis software for mapping vulnerable areas
 
+For learning and self-study, low-cost open-hardware injectors are a more accessible starting point. [ChipSHOUTER PicoEMP](https://github.com/newaetech/chipshouter-picoemp) is Colin O'Flynn's open-source EMFI design, and [Faulty Cat](https://github.com/ElectronicCats/faultycat) is a remix of it that adds crowbar voltage glitching on the same board, so both techniques can be practiced with one tool. They trade the performance and pulse control of professional equipment for price. Both use high voltage: keep the plastic shield on and read the safety instructions before powering them.
+
 Researchers have successfully used EMFI to extract encryption keys from secure elements, bypass secure boot implementations, and recover protected firmware from various devices.
 
 The spatial precision of EMFI creates both challenges and opportunities. Finding the exact location to target requires patience and experimentation, but once found, exploits can be remarkably reliable and difficult to mitigate without comprehensive redesign.
