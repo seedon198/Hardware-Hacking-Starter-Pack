@@ -412,7 +412,7 @@ Effective security testing requires specialized equipment capable of interceptin
 
 | Tool Category | Representative Equipment | Primary Capabilities | Typical Applications |
 |---------------|--------------------------|----------------------|----------------------|
-| **Multi-Protocol Proxies** | Proxmark3<br>Chameleon Mini/Tiny<br>HydraNFC<br>ChameleonUltra | Protocol analysis<br>Signal capture<br>Emulation<br>Attack implementation | Comprehensive analysis<br>Replay attacks<br>Protocol fuzzing<br>Security research |
+| **Multi-Protocol Proxies** | Proxmark3<br>Chameleon Mini/Tiny<br>HydraNFC<br>ChameleonUltra<br>BomberCat | Protocol analysis<br>Signal capture<br>Emulation<br>Attack implementation | Comprehensive analysis<br>Replay attacks<br>Protocol fuzzing<br>Security research |
 | **Specialized Readers** | ACR122U + libnfc<br>RC522 modules<br>Custom firmware readers<br>Research-grade readers | Targeted protocol support<br>Flexible development platforms<br>Scriptable operations<br>Specific vulnerability testing | Focused testing<br>Protocol-specific analysis<br>Custom attack development<br>Field testing |
 | **RF Analysis Equipment** | Software-Defined Radio<br>Spectrum analyzers<br>Oscilloscopes<br>Signal generators | Raw signal analysis<br>Emission characterization<br>Timing analysis<br>Power analysis | Side-channel analysis<br>Signal manipulation<br>Eavesdropping research<br>Range testing |
 | **Side-Channel Tools** | ChipWhisperer<br>Custom power analysis rigs<br>EM probes<br>Timing analysis setups | Power analysis<br>Electromagnetic analysis<br>Timing attack implementation<br>Fault injection | Key extraction<br>Cryptographic analysis<br>Implementation verification<br>Security validation |
@@ -420,6 +420,8 @@ Effective security testing requires specialized equipment capable of interceptin
 The Proxmark3 deserves special attention as perhaps the most versatile and widely used tool for RFID security research. This open-source device supports multiple frequency bands and protocols, enabling everything from basic signal capture to sophisticated attack implementation. Its modular architecture supports both low-frequency (125-134 kHz) and high-frequency (13.56 MHz) operations, allowing testing across most common RFID implementations. The active community development ensures compatibility with emerging systems and attack methodologies.
 
 Chameleon devices focus on emulation capabilities, allowing researchers to impersonate various tag types or readers. This functionality proves particularly valuable for testing authentication systems, as it enables verification of whether a system correctly distinguishes between legitimate credentials and unauthorized emulations. The newer ChameleonUltra extends these capabilities with more powerful hardware and expanded protocol support.
+
+[BomberCat](https://github.com/ElectronicCats/BomberCat) is an open-hardware board (RP2040, NXP PN7150, ESP32) for authorized audits of contactless readers and payment terminals. It reads and emulates NFC cards, relays them over Wi-Fi with NFCGate, and replays magnetic-stripe tracks. It covers 13.56 MHz only, so low-frequency (125 kHz) credentials still call for a tool such as the Proxmark3.
 
 For those working with NFC-enabled mobile devices, software tools like NFCGate (Android) and NFC Tools Pro provide valuable capabilities without requiring specialized hardware. These applications leverage the built-in NFC hardware in smartphones to implement many testing functions, though with limitations compared to dedicated research equipment.
 
